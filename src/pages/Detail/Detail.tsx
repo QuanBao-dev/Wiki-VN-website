@@ -211,9 +211,7 @@ const Detail = () => {
                   : ""
               }
               src={
-                detailState.image_nsfw ||
-                detailState.sexual !== 0 ||
-                detailState.violence !== 0
+                detailState.image_nsfw
                   ? "/background.jpg"
                   : detailState.image
               }
